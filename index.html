@@ -32,7 +32,7 @@
   <main class="max-w-4xl mx-auto px-4 py-8">
     <!-- Config Warning Banner -->
     <div id="configWarning" class="hidden mb-6 p-4 rounded-xl bg-amber-50 border border-amber-300 text-amber-900 text-sm">
-      <strong>Setup Needed:</strong> Replace <code>https://jtmpuljqvzlbfiovmaii.supabase.co</code> and <code>sb_publishable_liWDMAmE1_FakO1Ek0WFpg_3SrUheb0</code> inside <code>index.html</code> with your Supabase Project URL and public anon key.
+      <strong>Setup Needed:</strong> Replace <code>YOUR_SUPABASE_URL_HERE</code> and <code>YOUR_SUPABASE_ANON_KEY_HERE</code> inside <code>index.html</code> with your Supabase Project URL and public anon key.
     </div>
 
     <!-- ==================== TAB 1: SURVEY FORM ==================== -->
@@ -230,7 +230,7 @@
     // PASTE YOUR SUPABASE KEYS BELOW (Keep the quotes!)
     // ========================================================
     const SUPABASE_URL = "https://jtmpuljqvzlbfiovmaii.supabase.co";
-    const SUPABASE_ANON_KEY = sb_publishable_liWDMAmE1_FakO1Ek0WFpg_3SrUheb0"";
+    const SUPABASE_ANON_KEY = "sb_publishable_liWDMAmE1_FakO1Ek0WFpg_3SrUheb0";
 
     const isConfigured = !SUPABASE_URL.includes("YOUR_SUPABASE") && !SUPABASE_ANON_KEY.includes("YOUR_SUPABASE");
     if (!isConfigured) document.getElementById("configWarning").classList.remove("hidden");
